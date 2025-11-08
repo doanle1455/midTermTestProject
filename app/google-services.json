@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "660300156199",
+    "project_id": "midterm-noteapp",
+    "storage_bucket": "midterm-noteapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:660300156199:android:0bef555deab1ff1ccd6d02",
+        "android_client_info": {
+          "package_name": "com.example.midtermtest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_Uy8z4jBYcCvqW3SpNCqA9c_az7Bu9KE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
